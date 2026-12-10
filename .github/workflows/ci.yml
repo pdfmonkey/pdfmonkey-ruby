@@ -19,8 +19,6 @@ jobs:
             bundler: 2.6.3
           - ruby: "4.0"
             bundler: 2.6.3
-          - ruby: "4.0.1"
-            bundler: 2.6.3
           - ruby: head
             bundler: 4.0.21
             experimental: true
